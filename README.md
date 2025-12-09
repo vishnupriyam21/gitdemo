@@ -1,2 +1,2 @@
 # gitdemo
-This the GitHub repo
+This the GitHub repositary
